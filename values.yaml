@@ -1,0 +1,12 @@
+replicaCount: 2
+
+image:
+  repository: paymentacr12028.azurecr.io/payment-api
+  tag: "not-built-yet"
+
+service:
+  port: 80
+  targetPort: 8080
+
+ingress:
+  host: paymentdemo28920.centralindia.cloudapp.azure.com
