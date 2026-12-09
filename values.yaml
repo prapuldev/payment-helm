@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: paymentacr12028.azurecr.io/payment-api
-  tag: "not-built-yet"
+  tag: "v1.0-41a102a"
 
 service:
   port: 80
